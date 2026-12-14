@@ -1,0 +1,15 @@
+### Add a product
+POST http://localhost:5000/api/products
+Content-Type: application/json
+
+{
+    "name": "Laptop",
+    "sku": "LAP001",
+    "category": "Electronics",
+    "quantity": 25,
+    "price": 55000,
+    "warehouse": "Warehouse A",
+    "supplier": "Dell India"
+}
+### Get all products
+GET http://localhost:5000/api/products

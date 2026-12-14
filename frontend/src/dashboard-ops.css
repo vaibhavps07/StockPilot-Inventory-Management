@@ -1,0 +1,160 @@
+.app-shell{background:#f4f4f2}.sidebar{background:#1d1e20;color:#a5a7a3}.brand{color:#f3f4f0}.brand-mark{background:#d8fb38;color:#20231a;box-shadow:0 5px 14px #d8fb3830}.workspace-label,.nav-heading{color:#858984}.workspace-label{border-color:#353638}.nav-link{color:#b5b7b1}.nav-link:hover{background:#292b2a;color:#f7f8f2}.nav-link.active{background:#2b2e26;color:#e1ff55;box-shadow:inset 3px 0 #d9fa37}.nav-link.active .nav-icon{color:#e1ff55}.nav-count{background:#414438;color:#edff92}.sidebar-promo{border-color:#3b3e34;background:linear-gradient(145deg,#292d24,#212321)}.sidebar-promo>span{color:#d8fb38}.sidebar-bottom{border-color:#353638;color:#b7bab2}.status-dot{background:#d9f64a;box-shadow:0 0 0 4px #d9f64a1d}.main-area{background:#f3f4f1}.topbar{background:#fff;border-color:#e7e8e4}.console-dashboard{gap:13px;color:#252622}.console-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}.console-heading .eyebrow{margin-bottom:4px;color:#92968d;font-size:8px;letter-spacing:.14em}.console-heading .eyebrow span{padding:0 5px;color:#c0c3ba}.console-heading h1{margin:0;color:#21231f;font:800 25px Manrope,sans-serif;letter-spacing:-.04em}.console-heading p{display:flex;align-items:center;gap:7px;margin:5px 0 0;color:#8b8e86;font-size:9px}.console-heading p i{width:5px;height:5px;border-radius:50%;background:#a8d329}.console-heading-actions{display:flex;gap:7px}.console-secondary,.console-add{height:34px;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:0 11px;border:1px solid #e5e6e1;border-radius:6px;background:#fff;color:#5d6158;font-size:9px;font-weight:700;transition:.18s}.console-secondary:hover{border-color:#cfd2c8;background:#f8f9f5}.console-add{border-color:#d9fa3d;background:#d9fa3d;color:#24261f}.console-add:hover{background:#c9ec24;transform:translateY(-1px)}
+.console-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.console-kpi{position:relative;min-height:111px;display:flex;flex-direction:column;align-items:flex-start;padding:12px 13px 11px;border:1px solid #e7e8e3;border-radius:9px;background:#fff;color:#262822;transition:transform .18s,box-shadow .18s}.console-kpi:hover{transform:translateY(-2px);box-shadow:0 9px 22px #20231a0c}.console-kpi-dark{background:#222426;border-color:#222426;color:#f5f5ef}.console-kpi-symbol{position:absolute;top:11px;right:11px;width:23px;height:23px;display:grid;place-items:center;border-radius:7px;background:#303230;color:#d9fa3d;font-size:12px}.console-kpi-symbol.lime{background:#f2f8d8;color:#71920e}.console-kpi-symbol.green{background:#e8f8ed;color:#38a36c}.console-kpi-symbol.gold{background:#fff4df;color:#c89524}.console-kpi-label{color:#8a8d85;font-size:8px;font-weight:600}.console-kpi-dark .console-kpi-label{color:#c5c7c1}.console-kpi>b{margin:5px 0 2px;color:#262822;font:800 22px Manrope,sans-serif;letter-spacing:-.03em}.console-kpi-dark>b{color:#fff}.console-kpi>small{color:#9b9e96;font-size:7px}.console-kpi-dark>small{color:#aeb1a9}.console-kpi>small i{position:absolute;right:13px;bottom:12px;color:#d9fa3d;font-style:normal;font-size:10px}
+.console-panel-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(270px,.82fr);gap:10px}.console-panel{min-width:0;border:1px solid #e7e8e3;border-radius:9px;background:#fff;box-shadow:0 2px 9px #25271f05;overflow:hidden}.console-panel-head{min-height:55px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;border-bottom:1px solid #eeefeb}.console-kicker{display:block;margin-bottom:3px;color:#9a9d95;font-size:7px;font-weight:800;letter-spacing:.13em}.console-panel-head h2{margin:0;color:#282a25;font:800 12px Manrope,sans-serif;letter-spacing:-.02em}.console-panel-head p{margin:4px 0 0;color:#999c94;font-size:8px}.console-panel-head>a{flex:none;color:#758f17;font-size:8px;font-weight:700}.console-panel-head>a span{margin-left:3px}.console-chart-panel{min-height:236px}.console-chart-legend{display:flex;justify-content:flex-end;gap:12px;padding:9px 14px 0;color:#8f928b;font-size:7px}.console-chart-legend span{display:flex;align-items:center;gap:5px}.console-chart-legend i{width:8px;height:8px;border-radius:50%;background:#d5f239}.console-chart-legend span:nth-child(2) i{background:#ea9b79}.console-chart-rows{padding:8px 14px 0}.console-chart-row{display:grid;grid-template-columns:minmax(105px,145px) 1fr 42px;align-items:center;gap:10px;margin:13px 0}.console-chart-name{min-width:0}.console-chart-name b,.console-chart-name small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.console-chart-name b{color:#4a4d45;font-size:8px}.console-chart-name small{margin-top:3px;color:#a2a59d;font-size:7px}.console-chart-track{height:11px;position:relative;border-radius:8px;background:repeating-linear-gradient(90deg,#f0f1ed 0,#f0f1ed 1px,transparent 1px,transparent 25%)}.console-chart-track>span{position:absolute;left:0;top:0;height:100%;min-width:2px;border-radius:8px;background:linear-gradient(90deg,#d7f238,#a9d52b);transition:width .35s}.console-chart-track>span.warning{background:linear-gradient(90deg,#f5c96a,#e9a06c)}.console-chart-track>i{position:absolute;top:-4px;width:2px;height:19px;border-radius:3px;background:#e89575;box-shadow:0 0 0 2px #fff}.console-chart-row>strong{color:#54574f;text-align:right;font:800 10px Manrope,sans-serif}.console-chart-row>strong.warning{color:#c37d4f}.console-chart-row>strong small{display:block;margin-top:1px;color:#a3a69e;font:400 6px 'DM Sans',sans-serif}.console-chart-axis{display:flex;justify-content:space-between;margin:2px 54px 11px 169px;color:#a3a69e;font-size:6px}.console-empty{padding:22px 14px;color:#9a9d96;text-align:center;font-size:8px}.console-category-list{padding:4px 13px}.console-category{padding:8px 0;border-bottom:1px solid #f0f1ed}.console-category:last-child{border-bottom:0}.console-category>div:first-child{display:flex;align-items:center;gap:7px}.console-category-mark{width:23px;height:23px;display:grid;place-items:center;border-radius:6px;background:#f3f8df;color:#7d9c18;font:800 8px Manrope,sans-serif}.mark-1{background:#e8f5ef;color:#359b6a}.mark-2{background:#fff1df;color:#c48b32}.mark-3{background:#f0ecff;color:#8270bf}.console-category b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#4e5149;font-size:8px}.console-category strong{color:#494c45;font-size:8px}.console-category strong small{color:#a0a39b;font-size:6px;font-weight:400}.console-category-track{height:4px;margin:6px 0 0 30px;border-radius:6px;background:#eff0eb;overflow:hidden}.console-category-track i{display:block;height:100%;border-radius:6px;background:#d4f136}.console-category-total{display:flex;justify-content:space-between;margin:2px 13px 10px;padding-top:8px;border-top:1px solid #eff0eb;color:#a0a39b;font-size:7px}.console-category-total b{color:#65685f}
+.console-products-panel{margin-top:0}.console-products-head{border-bottom:0}.console-link-button{padding:7px 9px;border:1px solid #e5e6e0;border-radius:5px;background:white;color:#55594f!important}.console-category-tabs{display:flex;gap:5px;overflow-x:auto;padding:0 13px 9px;border-bottom:1px solid #eeefeb;scrollbar-width:none}.console-category-tabs button{flex:none;padding:6px 8px;border:1px solid #e8e9e4;border-radius:5px;background:#fafbf8;color:#777b71;font-size:7px;cursor:pointer}.console-category-tabs button.selected{border-color:#272925;background:#272925;color:#f8f9f2}.console-category-tabs small{margin-left:5px;color:#9da198;font-size:6px}.console-category-tabs button.selected small{color:#d7f239}.console-product-table th{padding:8px 10px;background:#f9faf7;color:#989b93;font-size:6px;letter-spacing:.1em}.console-product-table td{padding:7px 10px;font-size:7px;color:#767970}.console-product-table th:first-child,.console-product-table td:first-child{padding-left:14px}.console-product-table .product-cell{gap:7px}.console-product-table .product-thumb{width:25px;height:25px;border-radius:6px;font-size:9px}.console-product-table .product-cell b{color:#45483f;font-size:8px}.console-product-table .product-cell small{margin-top:2px;font-size:6px}.console-product-table .stock-badge{padding:4px 6px;font-size:6px}.console-product-table .stock-badge i{width:4px;height:4px}.console-unit{color:#a3a69e;font-size:6px}.console-product-table .category-tag{padding:3px 5px;background:#f3f4f0;color:#7b7e75;font-size:6px}
+.console-bottom-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(270px,.82fr);gap:10px}.console-restock-panel,.console-warehouse-panel{min-height:186px}.console-panel-head h2 em{margin-left:2px;padding:3px 6px;border-radius:10px;background:#f4f7e8;color:#6f8d12;font:700 7px 'DM Sans',sans-serif;font-style:normal}.console-restock-list{padding:1px 13px}.console-restock-item{min-height:38px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #f0f1ed}.console-restock-item:last-child{border-bottom:0}.console-restock-icon{width:24px;height:24px;display:grid;place-items:center;flex:none;border-radius:6px;background:#f4f7e8;color:#728d19;font:800 8px Manrope,sans-serif}.console-restock-name{flex:1;min-width:0}.console-restock-name b,.console-restock-name small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.console-restock-name b{color:#4b4e46;font-size:7px}.console-restock-name small{margin-top:2px;color:#9c9f97;font-size:6px}.console-gap{min-width:34px;color:#789314;text-align:center;font:800 8px Manrope,sans-serif}.console-gap.empty{color:#d27662}.console-gap small{display:block;margin-top:1px;color:#a0a39c;font:400 5px 'DM Sans',sans-serif}.console-restock-item>a{padding:5px 7px;border:1px solid #e5e7df;border-radius:4px;color:#62665d;font-size:6px}.console-restock-item>a:hover{border-color:#cee751;background:#f7fbe9}.console-clear{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:111px;gap:4px;color:#718d11}.console-clear>span{width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:#f1f7df}.console-clear b{font-size:8px}.console-clear small{color:#9c9f97;font-size:7px}.console-warehouse-icon{width:25px;height:25px;display:grid;place-items:center;border-radius:7px;background:#f4f7e8;color:#768e21}.console-locations{padding:4px 13px}.console-location{min-height:36px;display:flex;align-items:center;gap:7px;border-bottom:1px solid #f0f1ed}.console-location-icon{width:23px;height:23px;display:grid;place-items:center;border-radius:6px;background:#f4f7e8;color:#829b24;font-size:12px}.console-location-icon.loc-1{background:#e9f5ef;color:#369569}.console-location-icon.loc-2{background:#f0edff;color:#7e71bc}.console-location>span:nth-child(2){flex:1;min-width:0}.console-location b,.console-location span:nth-child(2) small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.console-location b{color:#51544c;font-size:7px}.console-location span:nth-child(2) small{margin-top:2px;color:#a0a39b;font-size:6px}.console-location>strong{color:#50534a;text-align:right;font:800 9px Manrope,sans-serif}.console-location>strong small{display:block;color:#a0a39b;font:400 5px 'DM Sans',sans-serif}.console-warehouse-link{display:flex;justify-content:space-between;margin:6px 13px 10px;padding-top:7px;border-top:1px solid #eff0ec;color:#758d18;font-size:7px;font-weight:700}.console-recent-panel .console-panel-head{min-height:49px}.console-recent-panel .console-product-table th{padding-top:7px;padding-bottom:7px}.console-recent-panel .console-product-table td{padding-top:6px;padding-bottom:6px}
+@media(max-width:1000px){.console-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.console-panel-grid,.console-bottom-grid{grid-template-columns:minmax(0,1.1fr) minmax(245px,.9fr)}}
+@media(max-width:760px){.console-panel-grid,.console-bottom-grid{grid-template-columns:1fr}.console-welcome-art{display:none}.console-chart-panel,.console-categories-panel,.console-restock-panel,.console-warehouse-panel{min-height:auto}.console-product-table th:nth-child(3),.console-product-table td:nth-child(3){display:none}}
+@media(max-width:520px){.console-heading{align-items:flex-start}.console-heading h1{font-size:21px}.console-heading-actions{flex-direction:column;gap:5px}.console-secondary,.console-add{height:29px;padding:0 7px;font-size:7px}.console-secondary span{display:none}.console-kpis{gap:7px}.console-kpi{min-height:94px;padding:10px}.console-kpi>b{font-size:19px}.console-panel-head{padding:10px}.console-panel-head h2{font-size:11px}.console-chart-rows{padding:7px 10px 0}.console-chart-row{grid-template-columns:minmax(90px,115px) 1fr 35px;gap:7px;margin:12px 0}.console-chart-name b{font-size:7px}.console-chart-axis{margin-left:126px;margin-right:42px}.console-product-table th,.console-product-table td{padding:7px 6px}.console-product-table th:first-child,.console-product-table td:first-child{padding-left:8px}.console-product-table th:nth-child(2),.console-product-table td:nth-child(2){display:none}.console-product-table .product-cell{gap:5px}.console-product-table .product-thumb{width:22px;height:22px}.console-link-button{padding:6px;font-size:7px}}
+
+/* Activity Log readability and sidebar submenu styles. */
+.activity-dashboard .console-heading .eyebrow{font-size:10px}
+.activity-dashboard .console-heading h1{font-size:30px}
+.activity-dashboard .console-heading p{font-size:13px;line-height:1.5}
+.activity-dashboard .console-secondary{font-size:13px;min-height:40px;padding-inline:15px}
+.activity-dashboard .console-panel-head{min-height:76px;padding:16px 19px}
+.activity-dashboard .console-kicker{font-size:10px}
+.activity-dashboard .console-panel-head h2{font-size:18px}
+.activity-dashboard .console-panel-head p{font-size:12px}
+.activity-dashboard .console-product-table th{padding:13px 16px;font-size:14px;letter-spacing:.07em}
+.activity-dashboard .console-product-table td{padding:19px 16px;font-size:18px;line-height:1.55;white-space:normal}
+.activity-dashboard .console-empty{padding:28px 18px;font-size:13px;line-height:1.6}
+@media(max-width:760px){.activity-dashboard .console-heading h1{font-size:27px}.activity-dashboard .console-heading p{font-size:12px}.activity-dashboard .console-product-table th{font-size:12px}.activity-dashboard .console-product-table td{font-size:15px;padding:13px 10px}}
+@media(max-width:520px){.activity-dashboard .console-heading h1{font-size:24px}.activity-dashboard .console-heading-actions{flex-direction:row}.activity-dashboard .console-secondary{height:36px;padding:0 10px;font-size:12px}.activity-dashboard .console-panel-head{padding:12px}.activity-dashboard .console-panel-head h2{font-size:16px}.activity-dashboard .console-product-table th{font-size:11px}.activity-dashboard .console-product-table td{font-size:14px;padding:12px 9px}}
+.sidebar-nav .nav-parent{width:100%;height:42px;padding:0 11px;display:flex;align-items:center;gap:13px;border:0;border-radius:8px;background:transparent;color:inherit;font:500 14px 'DM Sans',sans-serif;text-align:left;cursor:pointer}
+.sidebar-nav .nav-parent:hover{background:#292b2a;color:#f7f8f2}
+.sidebar-nav .nav-parent .nav-chevron{margin-left:auto;color:#858984;font-size:16px;transition:transform .18s}
+.sidebar-nav .nav-parent .nav-chevron.open{transform:rotate(180deg)}
+.sidebar-nav .nav-children{margin:3px 0 7px 20px;padding-left:12px;border-left:1px solid #41433e}
+.sidebar-nav .nav-child{min-height:38px;padding:9px 10px;display:flex;align-items:center;border-radius:6px;color:#b5b7b1;font-size:13px;line-height:1.35}
+.sidebar-nav .nav-child:hover,.sidebar-nav .nav-child.active{background:#292b2a;color:#e1ff55}
+@media(max-width:700px){.sidebar-nav .nav-parent{width:auto;flex:0 0 auto;height:36px;padding:0 9px;gap:6px;font-size:12px}.sidebar-nav .nav-children{position:absolute;left:12px;z-index:6;min-width:180px;margin:4px 0;padding:6px;border:1px solid #41433e;border-radius:8px;background:#242624;box-shadow:0 8px 20px #0005}.sidebar-nav .nav-child{min-height:36px;padding:8px;font-size:12px}}
+
+/* Let the dark sidebar scroll independently from the main workspace. */
+.sidebar{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#4b4d49 #1d1e20}
+.sidebar-nav{flex:1 0 auto}
+
+/* Reports page readability, scoped to the Reports section. */
+.reports-dashboard .console-heading .eyebrow{font-size:10px}
+.reports-dashboard .console-heading h1{font-size:30px}
+.reports-dashboard .console-heading p{font-size:13px;line-height:1.5}
+.reports-dashboard .console-secondary{font-size:13px;min-height:40px;padding-inline:15px}
+.reports-dashboard .console-panel-head{min-height:76px;padding:16px 19px}
+.reports-dashboard .console-kicker{font-size:10px}
+.reports-dashboard .console-panel-head h2{font-size:18px}
+.reports-dashboard .console-panel-head p{font-size:12px}
+.reports-dashboard .console-product-table th{padding:13px 16px;font-size:14px;letter-spacing:.07em}
+.reports-dashboard .console-product-table td{padding:19px 16px;font-size:18px;line-height:1.55;white-space:normal}
+.reports-dashboard .console-empty{padding:28px 18px;font-size:13px;line-height:1.6}
+@media(max-width:760px){.reports-dashboard .console-heading h1{font-size:27px}.reports-dashboard .console-heading p{font-size:12px}.reports-dashboard .console-product-table th{font-size:12px}.reports-dashboard .console-product-table td{font-size:15px;padding:13px 10px}}
+@media(max-width:520px){.reports-dashboard .console-heading h1{font-size:24px}.reports-dashboard .console-panel-head{padding:12px}.reports-dashboard .console-panel-head h2{font-size:16px}.reports-dashboard .console-product-table th{font-size:11px}.reports-dashboard .console-product-table td{font-size:14px;padding:12px 9px}}
+
+/* Purchase Orders page readability, scoped to this section. */
+.purchase-orders-dashboard .console-heading .eyebrow{font-size:10px}
+.purchase-orders-dashboard .console-heading h1{font-size:30px}
+.purchase-orders-dashboard .console-heading p{font-size:13px;line-height:1.5}
+.purchase-orders-dashboard .console-secondary,.purchase-orders-dashboard .console-add{font-size:13px;min-height:40px;padding-inline:15px}
+.purchase-orders-dashboard .console-panel-head{min-height:76px;padding:16px 19px}
+.purchase-orders-dashboard .console-kicker{font-size:10px}
+.purchase-orders-dashboard .console-panel-head h2{font-size:18px}
+.purchase-orders-dashboard .console-panel-head p{font-size:12px}
+.purchase-orders-dashboard .console-product-table th{padding:13px 16px;font-size:14px;letter-spacing:.07em}
+.purchase-orders-dashboard .console-product-table td{padding:19px 16px;font-size:18px;line-height:1.55;white-space:normal}
+.purchase-orders-dashboard .console-empty{padding:28px 18px;font-size:13px;line-height:1.6}
+@media(max-width:760px){.purchase-orders-dashboard .console-heading h1{font-size:27px}.purchase-orders-dashboard .console-heading p{font-size:12px}.purchase-orders-dashboard .console-product-table th{font-size:12px}.purchase-orders-dashboard .console-product-table td{font-size:15px;padding:13px 10px}}
+@media(max-width:520px){.purchase-orders-dashboard .console-heading h1{font-size:24px}.purchase-orders-dashboard .console-panel-head{padding:12px}.purchase-orders-dashboard .console-panel-head h2{font-size:16px}.purchase-orders-dashboard .console-product-table th{font-size:11px}.purchase-orders-dashboard .console-product-table td{font-size:14px;padding:12px 9px}}
+
+/* Team & Access role guide. */
+.team-access-panel .console-panel-head{min-height:76px;padding:16px 19px}
+.team-access-panel .console-kicker{font-size:10px}
+.team-access-panel .console-panel-head h2{font-size:18px}
+.team-access-panel .console-panel-head p{font-size:12px}
+.team-access-status{padding:6px 10px;border:1px solid #e7eadf;border-radius:20px;background:#f7f9f0;color:#718d18;font-size:11px;font-weight:700;white-space:nowrap}
+.team-role-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px}
+.team-role-card{min-width:0;padding:17px;border:1px solid #e7e8e3;border-radius:9px;background:#fcfdfa}
+.team-role-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.team-role-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;background:#edf5d3;color:#718d18;font:800 15px Manrope,sans-serif}
+.team-role-icon.manager{background:#e8f5ef;color:#359b6a}
+.team-role-icon.viewer{background:#edf1f7;color:#6f7d91}
+.team-role-scope{color:#93988a;font-size:9px;font-weight:800;letter-spacing:.1em}
+.team-role-card h3{margin:13px 0 5px;color:#282a25;font:800 16px Manrope,sans-serif}
+.team-role-card>p{min-height:38px;margin:0;color:#85897f;font-size:12px;line-height:1.55}
+.team-role-card ul{display:grid;gap:9px;margin:14px 0 0;padding:13px 0 0;border-top:1px solid #eceee8;list-style:none}
+.team-role-card li{position:relative;padding-left:15px;color:#5f6359;font-size:12px;line-height:1.5}
+.team-role-card li:before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:#c6e84b}
+.team-access-note{display:flex;align-items:flex-start;gap:10px;margin:0 18px 18px;padding:12px 14px;border:1px solid #eceee6;border-radius:7px;background:#f7f8f4}
+.team-access-note>span{width:19px;height:19px;display:grid;place-items:center;flex:none;border-radius:50%;background:#e9efdb;color:#728a27;font-size:12px;font-weight:700}
+.team-access-note p{margin:0;color:#74786e;font-size:12px;line-height:1.55}
+.team-access-note b{color:#4a4e43}
+@media(max-width:900px){.team-role-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.team-access-panel .console-panel-head{padding:13px}.team-role-grid{grid-template-columns:1fr;padding:12px}.team-role-card{padding:15px}.team-role-card>p{min-height:0}.team-access-note{margin:0 12px 12px;padding:10px}}
+
+/* Settings overview cards. */
+.settings-overview{display:grid;gap:13px}
+.settings-connection-panel .console-panel-head,.settings-defaults-panel .console-panel-head{min-height:76px;padding:16px 19px}
+.settings-connection-panel .console-kicker,.settings-defaults-panel .console-kicker{font-size:10px}
+.settings-connection-panel .console-panel-head h2,.settings-defaults-panel .console-panel-head h2{font-size:18px}
+.settings-connection-panel .console-panel-head p,.settings-defaults-panel .console-panel-head p{font-size:12px}
+.settings-connection-status{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid #f0e7d7;border-radius:20px;background:#fff9ef;color:#9b7129;font-size:11px;font-weight:700;white-space:nowrap}
+.settings-connection-status i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.settings-connection-status.online{border-color:#dcefe4;background:#f0faf4;color:#37835b}
+.settings-readonly-tag{padding:6px 10px;border:1px solid #e7eadf;border-radius:20px;background:#f7f9f0;color:#718d18;font-size:11px;font-weight:700;white-space:nowrap}
+.settings-default-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px}
+.settings-default-card{min-width:0;padding:17px;border:1px solid #e7e8e3;border-radius:9px;background:#fcfdfa}
+.settings-default-label{display:block;color:#92968d;font-size:10px;font-weight:800;letter-spacing:.1em}
+.settings-default-card strong{display:block;margin-top:11px;color:#282a25;font:800 18px Manrope,sans-serif}
+.settings-default-card strong small{color:#718d18;font-size:16px}
+.settings-default-card p{margin:6px 0 0;color:#85897f;font-size:12px;line-height:1.55}
+@media(max-width:760px){.settings-default-grid{grid-template-columns:1fr 1fr;padding:12px}}
+@media(max-width:520px){.settings-default-grid{grid-template-columns:1fr}.settings-connection-panel .console-panel-head,.settings-defaults-panel .console-panel-head{padding:12px}.settings-default-card{padding:15px}}
+
+/* Dashboard readability, scoped to the main dashboard. */
+.dashboard-page .console-heading .eyebrow{font-size:10px}
+.dashboard-page .console-heading h1{font-size:30px}
+.dashboard-page .console-heading p{font-size:13px}
+.dashboard-page .console-heading-actions a{font-size:12px;min-height:40px;padding-inline:14px}
+.dashboard-page .console-kpi-label{font-size:11px}
+.dashboard-page .console-kpi>b{font-size:25px}
+.dashboard-page .console-kpi>small{font-size:10px}
+.dashboard-page .console-panel-head{min-height:68px;padding:14px 17px}
+.dashboard-page .console-kicker{font-size:10px}
+.dashboard-page .console-panel-head h2{font-size:16px}
+.dashboard-page .console-panel-head p{font-size:11px}
+.dashboard-page .console-panel-head>a{font-size:11px}
+.dashboard-page .console-chart-legend{font-size:10px}
+.dashboard-page .console-chart-name b,.dashboard-page .console-category b,.dashboard-page .console-restock-name b,.dashboard-page .console-location b{font-size:12px}
+.dashboard-page .console-chart-name small,.dashboard-page .console-restock-name small,.dashboard-page .console-location span:nth-child(2) small{font-size:10px}
+.dashboard-page .console-chart-row>strong,.dashboard-page .console-location>strong{font-size:14px}
+.dashboard-page .console-chart-row>strong small,.dashboard-page .console-location>strong small{font-size:10px}
+.dashboard-page .console-chart-axis{font-size:9px}
+.dashboard-page .console-category strong{font-size:11px}
+.dashboard-page .console-category strong small,.dashboard-page .console-category-total{font-size:10px}
+.dashboard-page .console-product-table th{font-size:11px;padding:10px 11px}
+.dashboard-page .console-product-table td{font-size:12px;padding:10px 11px}
+.dashboard-page .console-product-table .product-cell b{font-size:12px}
+.dashboard-page .console-product-table .product-cell small{font-size:10px}
+.dashboard-page .console-product-table .stock-badge,.dashboard-page .console-product-table .category-tag{font-size:10px}
+.dashboard-page .console-unit{font-size:10px}
+.dashboard-page .console-empty{font-size:12px}
+.dashboard-page .console-gap{font-size:12px}
+.dashboard-page .console-gap small,.dashboard-page .console-restock-item>a,.dashboard-page .console-warehouse-link{font-size:10px}
+.dashboard-page .console-clear b{font-size:12px}
+.dashboard-page .console-clear small{font-size:10px}
+.dashboard-page .ops-footer-note{font-size:11px}
+@media(max-width:760px){.dashboard-page .console-heading h1{font-size:27px}.dashboard-page .console-panel-head h2{font-size:15px}.dashboard-page .console-product-table th{font-size:10px}.dashboard-page .console-product-table td{font-size:11px}.dashboard-page .console-chart-name b,.dashboard-page .console-restock-name b,.dashboard-page .console-location b{font-size:11px}}
+@media(max-width:520px){.dashboard-page .console-heading h1{font-size:24px}.dashboard-page .console-kpi-label{font-size:10px}.dashboard-page .console-kpi>small{font-size:9px}.dashboard-page .console-panel-head h2{font-size:14px}}
+
+/* Locations and stock transfer pages. */
+.locations-dashboard .console-heading .eyebrow,.transfers-dashboard .console-heading .eyebrow{font-size:10px}
+.locations-dashboard .console-heading h1,.transfers-dashboard .console-heading h1{font-size:30px}
+.locations-dashboard .console-heading p,.transfers-dashboard .console-heading p{font-size:13px;line-height:1.5}
+.locations-dashboard .console-secondary,.transfers-dashboard .console-secondary{font-size:13px;min-height:40px;padding-inline:15px}
+.locations-dashboard .console-panel-head,.transfers-dashboard .console-panel-head{min-height:76px;padding:16px 19px}
+.locations-dashboard .console-kicker,.transfers-dashboard .console-kicker{font-size:10px}
+.locations-dashboard .console-panel-head h2,.transfers-dashboard .console-panel-head h2{font-size:18px}
+.locations-dashboard .console-panel-head p,.transfers-dashboard .console-panel-head p{font-size:12px}
+.locations-dashboard .console-product-table th,.transfers-dashboard .console-product-table th{padding:13px 16px;font-size:14px;letter-spacing:.07em}
+.locations-dashboard .console-product-table td,.transfers-dashboard .console-product-table td{padding:19px 16px;font-size:18px;line-height:1.55;white-space:normal}
+.locations-dashboard .console-empty,.transfers-dashboard .console-empty{padding:28px 18px;font-size:14px;line-height:1.6}
+@media(max-width:760px){.locations-dashboard .console-heading h1,.transfers-dashboard .console-heading h1{font-size:27px}.locations-dashboard .console-heading p,.transfers-dashboard .console-heading p{font-size:12px}.locations-dashboard .console-product-table th,.transfers-dashboard .console-product-table th{font-size:12px}.locations-dashboard .console-product-table td,.transfers-dashboard .console-product-table td{font-size:15px;padding:13px 10px}}
+@media(max-width:520px){.locations-dashboard .console-heading h1,.transfers-dashboard .console-heading h1{font-size:24px}.locations-dashboard .console-panel-head,.transfers-dashboard .console-panel-head{padding:12px}.locations-dashboard .console-panel-head h2,.transfers-dashboard .console-panel-head h2{font-size:16px}.locations-dashboard .console-product-table th,.transfers-dashboard .console-product-table th{font-size:11px}.locations-dashboard .console-product-table td,.transfers-dashboard .console-product-table td{font-size:14px;padding:12px 9px}}
